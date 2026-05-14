@@ -25,9 +25,9 @@ predictions in **L/100km**.
 
 ## 📸 Dashboard Preview
 
-![Main Dashboard](assets\dashboard_main.png)
+![Main Dashboard](assets/dashboard_main.png)
 
-![Prediction Output](assets\prediction_output.png)
+![Prediction Output](assets/prediction_output.png)
 
 ---
 
