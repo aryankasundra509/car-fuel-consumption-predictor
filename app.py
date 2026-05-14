@@ -111,7 +111,11 @@ if st.button("Predict Fuel Consumption", type="primary", use_container_width= Tr
     
     prediction = model.predict(input_df)[0]
 
+    mileage_kmpl = 100 / prediction
+
     main_val = f"{prediction:.2f} L/100km"
+
+    desc = f"<span style='color: #ffffff; font-size: 30px; font-weight: bold;'>Indian Mileage: {mileage_kmpl:.2f} km/L</span><br><br><span style='font-size: 18px; color: #dcdcdc;'>🎯 Model Accuracy (R²): 94.15% &nbsp; | &nbsp; 📏 MAE: 0.58 ±</span>"
   
     st.markdown(f"""
         <div style="
@@ -123,7 +127,7 @@ if st.button("Predict Fuel Consumption", type="primary", use_container_width= Tr
             width: 36%;
             margin: 0 auto;
         ">
-            <div style="font-size: 36px;">🚗Estimated Fuel Consumption<br></div>
+            <div style="font-size: 36px;">Estimated Fuel Consumption<br></div>
             <div style="
                 font-size: 46px;
                 font-weight: bold;
@@ -133,7 +137,6 @@ if st.button("Predict Fuel Consumption", type="primary", use_container_width= Tr
             <div style="
                 font-size: 17px;
                 color: #CCCCCC;
-            ">🎯 Model Accuracy (R²): 94.15% &nbsp; | &nbsp; 📏 MAE: 0.58 ±
-            </div>
+            ">{desc}</div>
         </div>
     """, unsafe_allow_html=True)
